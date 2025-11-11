@@ -1,0 +1,41 @@
+﻿
+@model Account
+
+
+<div class="container-fluid">
+
+    <div class="row">
+        <div class="col-sm-12 col-md-12 col-xl-12 text-center">
+            <h1>
+                Register
+            </h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-4 col-md-4 col-xl-4 align-self-center">
+            
+            <form asp-action="RegisterAccount" method="post">
+                <div class="mb-3">
+                    <label asp-for="id">Id</label>
+                    <input type="number" name="id" asp-for="id" class="form-control w-100" />
+                </div>
+                <div class="mb-3">
+                   <label asp-for="username">Username</label>
+                    <input type="text" name="username" asp-for="username" class="form-control w-100" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="fullname">Fullname</label>
+                    <input type="text" name="fullname" asp-for="fullname" class="form-control w-100" />
+                </div>
+                <div class="mb-3">
+                    <label asp-for="password">Password</label>
+                    <input type="password" name="password" asp-for="password" class="form-control w-100" />
+                </div>
+                <button type="submit" class="btn btn-outline-success w-100">
+                    Register
+                </button>
+            </form>
+
+        </div>
+    </div>
+</div>
