@@ -169,3 +169,4 @@ C:\Users\hangoclinh\source\repos\AuthApp\AuthApp\bin\Debug\net8.0\runtimes\brows
 C:\Users\hangoclinh\source\repos\AuthApp\AuthApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\hangoclinh\source\repos\AuthApp\AuthApp\obj\Debug\net8.0\AuthApp.csproj.AssemblyReference.cache
 C:\Users\hangoclinh\source\repos\AuthApp\AuthApp\obj\Debug\net8.0\AuthApp.csproj.Up2Date
+C:\Users\hangoclinh\source\repos\AuthApp\AuthApp\obj\Debug\net8.0\AuthApp.sourcelink.json

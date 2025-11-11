@@ -10,5 +10,7 @@ namespace AuthApp.Data
         }
 
         public DbSet<Account> Accounts { get; set; }
+        public DbSet<Category> Categories { get; set; }
+        public DbSet<TaskJob> Tasks { get; set; }
     }
 }
