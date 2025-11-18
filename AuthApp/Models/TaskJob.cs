@@ -7,16 +7,19 @@ namespace AuthApp.Models
     public class TaskJob
     {
         [Key]
-        public int id { get; set; }
+        public int Id { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string name { get; set; }
+        public string Name { get; set; }
         [Required]
-        public int category_id { get; set; }
+        public int CategoryId { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string description { get; set; }
+        public string Description { get; set; }
         [Required]
-        public int user_id { get; set; }
+        public int AccountId { get; set; }
+
+        public Category? Category { get; set; }
+        public Account? Account { get; set; }
     }
 }

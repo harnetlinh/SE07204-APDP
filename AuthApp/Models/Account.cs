@@ -7,16 +7,18 @@ namespace AuthApp.Models
     public class Account
     {
         [Key]
-        public int id { get; set; }
+        public int Id { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string fullname { get; set; }
+        public string Fullname { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string username { get; set; }
+        public string Username { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string password { get; set; }
+        public string Password { get; set; }
+
+        public ICollection<TaskJob>? Tasks { get; set; }
 
     }
 }

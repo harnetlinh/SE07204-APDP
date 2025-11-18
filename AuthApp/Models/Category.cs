@@ -7,9 +7,11 @@ namespace AuthApp.Models
     public class Category
     {
         [Key]
-        public int id { get; set; }
+        public int Id { get; set; }
         [Required]
         [DataType(DataType.Text)]
-        public string name { get; set; }
+        public string Name { get; set; }
+
+        public ICollection<TaskJob>? Tasks { get; set; }
     }
 }

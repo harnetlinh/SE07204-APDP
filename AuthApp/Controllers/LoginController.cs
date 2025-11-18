@@ -18,7 +18,7 @@ namespace AuthApp.Controllers
         [HttpPost]
         public async Task<IActionResult> Login(string username, string password)
         {
-            var account = await _context.Accounts.FirstOrDefaultAsync(u => u.username == username && u.password == password);
+            var account = await _context.Accounts.FirstOrDefaultAsync(u => u.Username == username && u.Password == password);
             if (account == null)
             {
                 ViewBag.Username = "";
@@ -28,7 +28,8 @@ namespace AuthApp.Controllers
             else
             {
                 HttpContext.Session.SetString("Username", username);
-                HttpContext.Session.SetString("Fullname", account.fullname);
+                HttpContext.Session.SetString("Fullname", account.Fullname);
+                HttpContext.Session.SetInt32("AccountId", Convert.ToInt32(account.Id));
                 ViewBag.Username = username;
                 return View("Success");
             }
